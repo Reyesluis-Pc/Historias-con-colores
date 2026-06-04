@@ -83,5 +83,11 @@ img{
     .conenedor-tarjetas{
      grid-template-columns: 1fr;
     }
+    .tarjeta{
+        transform: none;
+    }
+    .tarjeta-derecha{
+        transform: none;
+    }
  }
 
